@@ -102,6 +102,5 @@ Every mod belongs to its author. They come here as Aslain's Mod Manager installs
 - Tier XI Ability Keybinds by [Gravity_Assist](https://wgmods.net/7905/)
 - Vehicle Reskin Renamer by [breeeze](https://wgmods.net/7499/)
 - Remove the incomplete ammo and crew icons from the carousel by Aslain
-- Remove the incomplete ammo and crew texts from the carousel by Aslain
 - Automatically close Wargaming.net Game Center
 - Tomato.gg ([page](https://www.tomato.gg/mod-guide))
