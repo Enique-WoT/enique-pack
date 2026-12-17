@@ -10,7 +10,7 @@ The World of Tanks mods and settings Enique plays with on stream, in one install
 
 Questions, bugs, ideas: [Enique's Discord](https://discord.gg/peAqwSBcNj).
 
-## The mods (game 2.4.2.1)
+## The mods (game 2.4.2.2)
 
 Every mod belongs to its author. They come here as Aslain's Mod Manager installs them for Enique. If you made one of them and want it out of the pack, open an issue or write on the Discord and it goes.
 
@@ -76,6 +76,7 @@ Every mod belongs to its author. They come here as Aslain's Mod Manager installs
 - Hide Completed Mission Categories by [Gravity_Assist](https://wgmods.net/8038/)
 - Object 279 Mission Auto Reset by [Aslain](https://wgmods.net/7747/)
 - Advanced Tech-tree by [OldSkool](https://wgmods.net/6242/)
+- Remove the incomplete ammo and crew icons from the carousel by Aslain
 
 ### Skins
 
@@ -101,6 +102,5 @@ Every mod belongs to its author. They come here as Aslain's Mod Manager installs
 - EBR Cruise Retainer by [Gravity_Assist](https://wgmods.net/7472/)
 - Tier XI Ability Keybinds by [Gravity_Assist](https://wgmods.net/7905/)
 - Vehicle Reskin Renamer by [breeeze](https://wgmods.net/7499/)
-- Remove the incomplete ammo and crew icons from the carousel by Aslain
 - Automatically close Wargaming.net Game Center
 - Tomato.gg ([page](https://www.tomato.gg/mod-guide))
