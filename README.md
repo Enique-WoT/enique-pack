@@ -5,7 +5,9 @@ The World of Tanks mods and settings Enique plays with on stream, in one install
 **[Download EniquePack-Setup.exe](https://github.com/Enique-WoT/enique-pack/releases/latest/download/EniquePack-Setup.exe)** (Windows). Windows may warn you about an unknown app: More info → Run anyway.
 
 - Tick the mods you want. Your own mods and settings are backed up first.
-- The mods update by themselves: when Enique updates his, yours follow the next time the updater checks (while the game is closed).
+- The mods update by themselves: when Enique updates his, yours follow as soon as the game is closed.
+- A game patch doesn't cost you your mods. After a small one they move along at once, after a big one they come back by themselves when they are ready for it.
+- The E near your clock shows what's new and has a switch for every mod.
 - Uninstall it in Windows Settings → Apps and your own setup comes back.
 
 Questions, bugs, ideas: [Enique's Discord](https://discord.gg/peAqwSBcNj).
@@ -23,7 +25,7 @@ Every mod belongs to its author. They come here as Aslain's Mod Manager installs
 
 ### Crosshairs
 
-- Battle Assistant for SPG ([page](http://wotinspector.com/en/battleassistant))
+- Battle Assistant for SPG by [reven86](https://wotinspector.com/en/battleassistant/)
 - Hitmarker Pro by [Aslain](https://wgmods.net/7736/)
 - Gun Constraints: aiming angles by [Polyacov_Yury](https://yadi.sk/d/d-AD_Dyt3L5Cy7)
 
