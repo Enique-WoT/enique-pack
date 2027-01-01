@@ -10,7 +10,7 @@ The World of Tanks mods and settings Enique plays with on stream, in one install
 - The E near your clock shows what's new and has a switch for every mod.
 - Uninstall it in Windows Settings → Apps and your own setup comes back.
 
-Questions, bugs, ideas: [Enique's Discord](https://discord.gg/peAqwSBcNj). How Enique plays with these mods: [Enique WoT on YouTube](https://www.youtube.com/@EniqueWoT).
+Questions, bugs, ideas: [Enique's Discord](https://discord.gg/peAqwSBcNj).
 
 ## The mods (game 2.4.2.2)
 
