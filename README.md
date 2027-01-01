@@ -10,11 +10,19 @@ The World of Tanks mods and settings Enique plays with on stream, in one install
 - The E near your clock shows what's new and has a switch for every mod.
 - Uninstall it in Windows Settings → Apps and your own setup comes back.
 
-Questions, bugs, ideas: [Enique's Discord](https://discord.gg/peAqwSBcNj).
+Questions, bugs, ideas: [Enique's Discord](https://discord.gg/peAqwSBcNj). How Enique plays with these mods: [Enique WoT on YouTube](https://www.youtube.com/@EniqueWoT).
 
 ## The mods (game 2.4.2.2)
 
 Every mod belongs to its author. They come here as Aslain's Mod Manager installs them for Enique. If you made one of them and want it out of the pack, open an issue or write on the Discord and it goes.
+
+### Enique's own mods
+
+- HP budget and TURBO by [Enique](https://discord.gg/peAqwSBcNj): How much HP you can lose without hurting the win, as a number above your HP bar: 400 at most in an even battle, more when your team is winning. TURBO blinks when a fast win or loss is coming.
+- How is the RNG today? by [Enique](https://discord.gg/peAqwSBcNj): A needle beside your damage panel: how much damage luck gave or took from you today, by where your shells land in the circle and by your damage rolls.
+- Marker Snap by [Enique](https://discord.gg/peAqwSBcNj): Hold Ctrl over the minimap and a ring takes the nearest tank: your ping lands exactly on it, a right click calls it by name.
+- Battle awareness by [Enique](https://discord.gg/peAqwSBcNj): Marks around your reticle point to the friends near you that you don't see. ALONE when nobody is there.
+- Settings window for these mods by [Enique](https://discord.gg/peAqwSBcNj): Ctrl + P in the garage opens a window with a page for each of these mods, with a preview that follows every slider.
 
 ### Camera
 
@@ -22,15 +30,16 @@ Every mod belongs to its author. They come here as Aslain's Mod Manager installs
 - Better Reticle Size by [Jak_Atackka](https://wgmods.net/6349)
 - Reticle Size Limit Remover by [Pruszko](https://wgmods.net/6373/)
 - Responsive Reticle by [Pruszko](https://wgmods.net/7413/)
+- Salvo Reticle Fix by [Zanju](https://wgmods.net/7860/)
 
 ### Crosshairs
 
 - Battle Assistant for SPG by [reven86](https://wotinspector.com/en/battleassistant/)
 - Hitmarker Pro by [Aslain](https://wgmods.net/7736/)
-- Gun Constraints: aiming angles by [Polyacov_Yury](https://yadi.sk/d/d-AD_Dyt3L5Cy7)
 
 ### Aim helpers
 
+- AutoAim Indication+
 - BalCalcMod (balistic calculation helper) by [ktod/Aslain](http://www.koreanrandom.com/forum/topic/30440-balcalcmod-%D0%BE%D1%82-ktod-09170/)
 - Aim Pro: focal length sensitivity ([page](https://wgmods.net/7113/))
 
@@ -41,9 +50,14 @@ Every mod belongs to its author. They come here as Aslain's Mod Manager installs
 
 ### Battle stats
 
-- In-battle WN8 calculator by ProTanki by ProTanki
+- Battle efficiency by OldSkool by OldSkool
 - Gun Marks Calculator protanki by [ProTanki](https://protanki.tv/)
 - Friends Marker by [OldSkool](https://wgmods.net/535/)
+- Spotted Status: OldSkool by OldSkool
+
+### Consumable Panel
+
+- Advanced Consumables Panel by [Kurzdor](https://github.com/Kurzdor/wotmods-public)
 
 ### Sixth sense
 
@@ -52,6 +66,8 @@ Every mod belongs to its author. They come here as Aslain's Mod Manager installs
 ### Graphics and maps
 
 - FPS Optimizer (from net.openwg.common) by [mixaill](https://gitlab.com/openwg/wot.common/-/releases)
+- Disable tank destruction effects by Aslain
+- Disable tree motion effects by Aslain
 - Fog and sun-glare remover by [Aslain](http://aslain.com)
 
 ### Garage
@@ -60,11 +76,14 @@ Every mod belongs to its author. They come here as Aslain's Mod Manager installs
 - x5 XP multiplier counter by [OldSkool](https://oldskool.vip)
 - Battle Result Unanonymizer by [Gravity_Assist](https://wgmods.net/7507/)
 - Little Helper Collection by [CHAMPi](https://wot.champi.de/)
+- Battle Hits by [poliroid](https://wgmods.net/5912/)
+- Armor Hits by [Sagtary](https://wgmods.net/8076/)
+- P.E.N.D.I.N.G. - Field Modification progress by [#mjrd](https://wgmods.net/8035/)
 - Free XP Helper by [Kurzdor](https://github.com/Kurzdor/wotmods-public)
 - Research Progress Bar by 14th_ua by [14th_ua](https://wgmods.net/7740/)
 - Depot Cleaner by Aslain
-- Directives Helper by [Zanju](https://wgmods.net/7815/)
 - Tank Info in Garage by [Z4imon](https://wgmods.net/7722/)
+- Garage Clock by Aslain
 - Quick Demount of Equipment by [panikaxa](https://wgmods.net/7365/)
 - Auto Equipment Return by Kurzdor by [Kurzdor](https://wgmods.net/6440/)
 - Clan rewards auto claim by Aslain
@@ -75,9 +94,12 @@ Every mod belongs to its author. They come here as Aslain's Mod Manager installs
 - Better Vehicle Preview by [Gravity_Assist](https://wgmods.net/7438/)
 - Scheduled Personal Reserves by [Gravity_Assist](https://wgmods.net/7720/)
 - Crucible Auto Reset by [Gravity_Assist](https://wgmods.net/7975/)
+- Crucible Garage Shortcut by [Gravity_Assist](https://wgmods.net/8024/)
 - Hide Completed Mission Categories by [Gravity_Assist](https://wgmods.net/8038/)
 - Object 279 Mission Auto Reset by [Aslain](https://wgmods.net/7747/)
 - Advanced Tech-tree by [OldSkool](https://wgmods.net/6242/)
+- Carousel Extended by Aslain
+- Extra Tank Filters by [panikaxa](https://koreanrandom.com/forum/topic/85211--)
 - Remove the incomplete ammo and crew icons from the carousel by Aslain
 
 ### Skins
@@ -85,12 +107,14 @@ Every mod belongs to its author. They come here as Aslain's Mod Manager installs
 - White destroyed tanks
 - Beige tracks on destroyed tanks
 - White train wagons
+- No Dirt ([page](https://wgmods.net/3095/))
 - Solid Armour Flashlight by [ReeceW1507](https://wgmods.net/7376)
 - Brighter Armour Flashlight by [ReeceW1507](https://wgmods.net/7515/)
 
 ### Minimap
 
-- HD minimap images by [reven86](https://wgmods.net/434/)
+- Minimap images: Tech by [reven86](https://wgmods.net/433/)
+- Destroyed Vehicles Marker by [OldSkool](http://oldskool.tv/)
 - Coloured base circles (red)
 
 ### Various
@@ -104,5 +128,7 @@ Every mod belongs to its author. They come here as Aslain's Mod Manager installs
 - EBR Cruise Retainer by [Gravity_Assist](https://wgmods.net/7472/)
 - Tier XI Ability Keybinds by [Gravity_Assist](https://wgmods.net/7905/)
 - Vehicle Reskin Renamer by [breeeze](https://wgmods.net/7499/)
+- Shadow Remover by [lgfrbcsgo](https://wgmods.net/2006/details)
 - Automatically close Wargaming.net Game Center
 - Tomato.gg ([page](https://www.tomato.gg/mod-guide))
+- Get Tank Artifacts - Save equipment and style information to a file by [panikaxa](https://koreanrandom.com/forum/topic/84974--)
